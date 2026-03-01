@@ -15,3 +15,7 @@ for (let i = 0; i < navLinks.length; i++) {
     sideNav.style.display = "none";
   });
 }
+
+// Auto-update copyright year — no more manual changes every January!
+const yearEl = document.getElementById("cpYear");
+if (yearEl) yearEl.textContent = new Date().getFullYear();
