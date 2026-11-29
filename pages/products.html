@@ -5,9 +5,9 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <meta name="description"
-        content="Explore Kafty Technologies' range of digital products and services — website templates, custom development, web apps, graphic design, and more." />
+        content="Explore Kafty Technologies' digital products — StayBroo, Kafty IMS, and Kafty TMS." />
     <meta name="keywords"
-        content="Kafty products, website templates, web development, app development, graphic design, Tirunelveli IT company" />
+        content="Kafty products, StayBroo, Kafty IMS, Kafty TMS, accommodation booking, institute management system, temple management system, Tirunelveli IT company" />
     <meta property="og:title" content="Our Products | Kafty Technologies" />
     <meta property="og:description"
         content="Discover our full range of digital products and services crafted for businesses of all sizes." />
@@ -282,6 +282,88 @@
             color: #d35400;
         }
 
+        .productCardTop {
+            display: flex;
+            align-items: flex-start;
+            justify-content: space-between;
+            gap: 12px;
+        }
+
+        .productMeta {
+            display: flex;
+            flex-direction: column;
+            gap: 4px;
+        }
+
+        .productCategory {
+            font-size: 0.8rem;
+            font-weight: 600;
+            color: var(--muted);
+            text-transform: uppercase;
+            letter-spacing: 0.8px;
+        }
+
+        .productTagline {
+            font-size: 0.95rem;
+            font-weight: 600;
+            color: var(--optional);
+            line-height: 1.5;
+            margin: 0;
+            flex: none !important;
+        }
+
+        .productDesc {
+            color: var(--muted);
+            font-size: 0.92rem;
+            line-height: 1.7;
+        }
+
+        .productFeaturesWrap {
+            border-top: 1px solid var(--border);
+            padding-top: 14px;
+            margin-top: auto;
+            display: flex;
+            flex-direction: column;
+            gap: 10px;
+        }
+
+        .productFeaturesLabel {
+            font-size: 0.8rem;
+            font-weight: 700;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            color: var(--primary);
+        }
+
+        .productFeaturesList {
+            list-style: none;
+            display: flex;
+            flex-direction: column;
+            gap: 7px;
+        }
+
+        .productFeaturesList li {
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            font-size: 0.88rem;
+            color: var(--optional);
+        }
+
+        .productFeaturesList li i {
+            color: var(--secondary);
+            font-size: 0.8rem;
+            flex-shrink: 0;
+        }
+
+        .card-navy .productFeaturesList li i {
+            color: var(--primary);
+        }
+
+        .card-teal .productFeaturesList li i {
+            color: #16a085;
+        }
+
         /* Color variants per card */
         .card-orange .productIconWrap {
             background: rgba(230, 126, 34, 0.12);
@@ -477,14 +559,14 @@
                     <a href="../index.html#aboutUs">
                         <li>About Us</li>
                     </a>
-                    <a href="../index.html#services">
+                    <a href="./services.html">
                         <li>Services</li>
-                    </a>
-                    <a href="./Template_Handler.html">
-                        <li>Templates</li>
                     </a>
                     <a href="./products.html">
                         <li>Our Products</li>
+                    </a>
+                    <a href="./internship.html">
+                        <li>Internship</li>
                     </a>
                     <a href="../index.html#contact">
                         <li>Contact Us</li>
@@ -508,15 +590,15 @@
                 <div id="sideNavLinks">
                     <a class="closing" href="../index.html"> Home </a>
                     <a class="closing" href="../index.html#aboutUs"> About Us </a>
-                    <a class="closing" href="../index.html#services"> Services </a>
-                    <a class="closing" href="./Template_Handler.html"> Templates </a>
+                    <a class="closing" href="./services.html"> Services </a>
                     <a class="closing" href="./products.html"> Our Products </a>
+                    <a class="closing" href="./internship.html"> Internship </a>
                     <a class="closing" href="../index.html#contact">Contact Us</a>
                 </div>
                 <div class="sideNavSocial">
-                    <a href=""><i class="fa-brands fa-instagram"></i></a>
+                    <a href="https://www.instagram.com/kaftytech" target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-instagram"></i></a>
                     <a href=""><i class="fa-brands fa-facebook-f"></i></a>
-                    <a href=""><i class="fa-brands fa-youtube"></i></a>
+                    <a href="https://www.youtube.com/@KaftyTechnologies" target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-youtube"></i></a>
                 </div>
             </div>
         </div>
@@ -525,14 +607,11 @@
         <div class="productsHero">
             <span class="heroTag">What We Offer</span>
             <h1>Digital Products <span>Built for Growth</span></h1>
-            <p>From stunning website templates to fully custom web applications — everything your business needs to
+            <p>From custom websites to powerful web applications — everything your business needs to
                 thrive online, crafted by Kafty Technologies.</p>
             <div class="heroActions">
                 <a class="heroBtnPrimary" href="../index.html#contact">
                     Get a Free Quote <i class="fa-solid fa-arrow-right"></i>
-                </a>
-                <a class="heroBtnSecondary" href="./Template_Handler.html">
-                    Browse Templates <i class="fa-solid fa-table-cells-large"></i>
                 </a>
             </div>
         </div>
@@ -540,130 +619,92 @@
         <!-- Products Grid -->
         <div class="productsSection">
             <p class="sectionLabel">Our Offerings</p>
-            <h2 class="sectionTitle">Products &amp; Services</h2>
-            <p class="sectionSub">More products coming soon. Stay tuned!</p>
+            <h2 class="sectionTitle">Our Products</h2>
+            <p class="sectionSub">Purpose-built platforms crafted by Kafty Technologies to simplify accommodation, education, and temple management.</p>
 
-            <style>
-                .phGrid {
-                    display: flex;
-                    flex-wrap: wrap;
-                    gap: 24px;
-                    justify-content: center;
-                    width: 100%;
-                    max-width: 1200px;
-                    padding: 10px 0 40px;
-                }
+            <div class="productsGrid">
 
-                .phGrid .card {
-                    width: 280px;
-                    height: 380px;
-                    cursor: default;
-                }
+                <!-- 01. StayBroo -->
+                <div class="productCard card-orange fade-in">
+                    <div class="productCardTop">
+                        <div class="productIconWrap">
+                            <i class="fa-solid fa-bed"></i>
+                        </div>
+                        <span class="productBadge">Available</span>
+                    </div>
+                    <div class="productMeta">
+                        <span class="productCategory">01 &bull; Accommodation Booking Platform</span>
+                        <h3>StayBroo</h3>
+                    </div>
+                    <p class="productTagline">Find comfortable spaces for temporary stays without the hassle.</p>
+                    <p class="productDesc">StayBroo helps people find and book affordable accommodation for interviews, examinations, temporary work and short-term stays.</p>
+                    <div class="productFeaturesWrap">
+                        <span class="productFeaturesLabel">Key Features</span>
+                        <ul class="productFeaturesList">
+                            <li><i class="fa-solid fa-check"></i> Room &amp; Space Discovery</li>
+                            <li><i class="fa-solid fa-check"></i> Direct Booking</li>
+                            <li><i class="fa-solid fa-check"></i> Flexible Pricing</li>
+                            <li><i class="fa-solid fa-check"></i> Verified Hosts</li>
+                            <li><i class="fa-solid fa-check"></i> Secure Booking Experience</li>
+                        </ul>
+                    </div>
+                    <a class="productLink" href="https://staybroo.com/" target="_blank" rel="noopener noreferrer">
+                        Explore StayBroo <i class="fa-solid fa-arrow-right"></i>
+                    </a>
+                </div>
 
-                .phImg {
-                    width: 100%;
-                    height: 15rem;
-                    border-radius: 12px 12px 0 0;
-                    background: linear-gradient(110deg, #e8ecf1 30%, #f1f5f9 50%, #e8ecf1 70%);
-                    background-size: 200% 100%;
-                    animation: shimmer 1.8s infinite linear;
-                }
-
-                @keyframes shimmer {
-                    0% {
-                        background-position: 200% center;
-                    }
-
-                    100% {
-                        background-position: -200% center;
-                    }
-                }
-
-                .phTitle {
-                    height: 14px;
-                    width: 60%;
-                    margin: 14px 10px 6px;
-                    border-radius: 6px;
-                    background: linear-gradient(110deg, #e8ecf1 30%, #f1f5f9 50%, #e8ecf1 70%);
-                    background-size: 200% 100%;
-                    animation: shimmer 1.8s infinite linear;
-                }
-
-                .phSub {
-                    height: 10px;
-                    width: 80%;
-                    margin: 0 10px 10px;
-                    border-radius: 6px;
-                    background: linear-gradient(110deg, #e8ecf1 30%, #f1f5f9 50%, #e8ecf1 70%);
-                    background-size: 200% 100%;
-                    animation: shimmer 1.8s infinite linear;
-                    opacity: 0.6;
-                }
-
-                .phLink {
-                    display: inline-block;
-                    margin: 6px 10px;
-                    font-size: 0.85rem;
-                    font-weight: 600;
-                    color: var(--muted);
-                    opacity: 0.45;
-                    pointer-events: none;
-                }
-            </style>
-
-            <div class="phGrid">
-
-                <div class="card fade-in">
-                    <div class="content">
-                        <div class="phImg"></div>
-                        <div class="phTitle"></div>
-                        <div class="phSub"></div>
-                        <span class="phLink">Coming Soon &nbsp;<i class="fa-solid fa-arrow-right"></i></span>
+                <!-- 02. Kafty IMS -->
+                <div class="productCard card-navy fade-in">
+                    <div class="productCardTop">
+                        <div class="productIconWrap">
+                            <i class="fa-solid fa-graduation-cap"></i>
+                        </div>
+                        <span class="productBadge">Coming Soon</span>
+                    </div>
+                    <div class="productMeta">
+                        <span class="productCategory">02 &bull; Institute Management System</span>
+                        <h3>Kafty IMS</h3>
+                    </div>
+                    <p class="productTagline">Simplify institute management with one powerful platform.</p>
+                    <p class="productDesc">Kafty IMS is designed to help educational and training institutes manage their daily operations, student records and administrative activities efficiently.</p>
+                    <div class="productFeaturesWrap">
+                        <span class="productFeaturesLabel">Key Features</span>
+                        <ul class="productFeaturesList">
+                            <li><i class="fa-solid fa-check"></i> Student Management</li>
+                            <li><i class="fa-solid fa-check"></i> Admission Management</li>
+                            <li><i class="fa-solid fa-check"></i> Attendance Management</li>
+                            <li><i class="fa-solid fa-check"></i> Fees Management</li>
+                            <li><i class="fa-solid fa-check"></i> Course &amp; Batch Management</li>
+                            <li><i class="fa-solid fa-check"></i> Asset Management</li>
+                            <li><i class="fa-solid fa-check"></i> Reports &amp; Analytics</li>
+                        </ul>
                     </div>
                 </div>
 
-                <div class="card fade-in">
-                    <div class="content">
-                        <div class="phImg"></div>
-                        <div class="phTitle"></div>
-                        <div class="phSub"></div>
-                        <span class="phLink">Coming Soon &nbsp;<i class="fa-solid fa-arrow-right"></i></span>
+                <!-- 03. Kafty TMS -->
+                <div class="productCard card-teal fade-in">
+                    <div class="productCardTop">
+                        <div class="productIconWrap">
+                            <i class="fa-solid fa-gopuram"></i>
+                        </div>
+                        <span class="productBadge">Coming Soon</span>
                     </div>
-                </div>
-
-                <div class="card fade-in">
-                    <div class="content">
-                        <div class="phImg"></div>
-                        <div class="phTitle"></div>
-                        <div class="phSub"></div>
-                        <span class="phLink">Coming Soon &nbsp;<i class="fa-solid fa-arrow-right"></i></span>
+                    <div class="productMeta">
+                        <span class="productCategory">03 &bull; Temple Management System</span>
+                        <h3>Kafty TMS</h3>
                     </div>
-                </div>
-
-                <div class="card fade-in">
-                    <div class="content">
-                        <div class="phImg"></div>
-                        <div class="phTitle"></div>
-                        <div class="phSub"></div>
-                        <span class="phLink">Coming Soon &nbsp;<i class="fa-solid fa-arrow-right"></i></span>
-                    </div>
-                </div>
-
-                <div class="card fade-in">
-                    <div class="content">
-                        <div class="phImg"></div>
-                        <div class="phTitle"></div>
-                        <div class="phSub"></div>
-                        <span class="phLink">Coming Soon &nbsp;<i class="fa-solid fa-arrow-right"></i></span>
-                    </div>
-                </div>
-
-                <div class="card fade-in">
-                    <div class="content">
-                        <div class="phImg"></div>
-                        <div class="phTitle"></div>
-                        <div class="phSub"></div>
-                        <span class="phLink">Coming Soon &nbsp;<i class="fa-solid fa-arrow-right"></i></span>
+                    <p class="productDesc">A digital platform designed to simplify temple administration, daily operations and devotee-related activities.</p>
+                    <div class="productFeaturesWrap">
+                        <span class="productFeaturesLabel">Proposed Features</span>
+                        <ul class="productFeaturesList">
+                            <li><i class="fa-solid fa-check"></i> Temple Information Management</li>
+                            <li><i class="fa-solid fa-check"></i> Devotee Management</li>
+                            <li><i class="fa-solid fa-check"></i> Pooja &amp; Seva Management</li>
+                            <li><i class="fa-solid fa-check"></i> Online Booking &amp; Reservations</li>
+                            <li><i class="fa-solid fa-check"></i> Donation Management</li>
+                            <li><i class="fa-solid fa-check"></i> Festival &amp; Event Management</li>
+                            <li><i class="fa-solid fa-check"></i> Accounts &amp; Reports</li>
+                        </ul>
                     </div>
                 </div>
 
@@ -690,9 +731,9 @@
                 </p>
             </div>
             <div class="footerSocialRow">
-                <a href=""><i class="fa-brands fa-instagram"></i></a>
+                <a href="https://www.instagram.com/kaftytech" target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-instagram"></i></a>
                 <a href=""><i class="fa-brands fa-facebook-f"></i></a>
-                <a href=""><i class="fa-brands fa-youtube"></i></a>
+                <a href="https://www.youtube.com/@KaftyTechnologies" target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-youtube"></i></a>
             </div>
         </div>
 

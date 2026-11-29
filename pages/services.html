@@ -1,0 +1,1003 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description"
+        content="Explore Kafty Technologies' services — Website Development, Web Application Development, Mobile App Development, and Industry-Based Solutions for businesses and enterprises." />
+    <meta name="keywords"
+        content="Kafty Technologies services, website development, web application development, mobile app development, CRM, ERP, SaaS, Tirunelveli IT company" />
+    <meta property="og:title" content="Our Services | Kafty Technologies" />
+    <meta property="og:description"
+        content="Modern websites, custom web applications, mobile apps, and industry-based solutions crafted for businesses of all sizes." />
+    <meta property="og:url" content="https://kaftytechnologies.in/pages/services.html" />
+    <meta property="og:type" content="website" />
+    <meta name="robots" content="index, follow" />
+    <link rel="stylesheet" href="../style.css" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"
+        integrity="sha512-Evv84Mr4kqVGRNSgIGL/F/aIDqQb7xQ2vcrdIwxfjThSH8CSR7PBEakCr51Ck+w+/U6swU2Im1vVX0SVk9ABhg=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link rel="shortcut icon" href="../assets/thumbnail.png" type="image/x-icon" />
+    <title>Our Services | Kafty Technologies</title>
+    <style>
+        /* ── Services page local styles ── */
+        .servicesPage {
+            display: none;
+        }
+
+        /* Hero */
+        .servicesHero {
+            width: 100%;
+            min-height: 62vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            padding: 130px 20px 64px;
+            background: linear-gradient(135deg, #f8fafc 0%, #e8f4fd 100%);
+            border-bottom: 1px solid var(--border);
+            position: relative;
+            overflow: hidden;
+        }
+
+        .servicesHero::before {
+            content: "";
+            position: absolute;
+            width: 600px;
+            height: 600px;
+            border-radius: 50%;
+            background: radial-gradient(circle, rgba(230, 126, 34, 0.08) 0%, transparent 70%);
+            top: -120px;
+            right: -100px;
+            pointer-events: none;
+        }
+
+        .servicesHero::after {
+            content: "";
+            position: absolute;
+            width: 420px;
+            height: 420px;
+            border-radius: 50%;
+            background: radial-gradient(circle, rgba(44, 62, 80, 0.06) 0%, transparent 70%);
+            bottom: -90px;
+            left: -80px;
+            pointer-events: none;
+        }
+
+        .heroTag {
+            display: inline-block;
+            background: rgba(230, 126, 34, 0.12);
+            color: var(--secondary);
+            font-weight: 600;
+            font-size: 0.82rem;
+            letter-spacing: 2px;
+            text-transform: uppercase;
+            padding: 6px 16px;
+            border-radius: 20px;
+            margin-bottom: 20px;
+            border: 1px solid rgba(230, 126, 34, 0.25);
+        }
+
+        .servicesHero h1 {
+            font-size: clamp(2rem, 5vw, 3.2rem);
+            font-weight: 800;
+            color: var(--primary);
+            margin-bottom: 16px;
+            line-height: 1.2;
+            position: relative;
+            z-index: 1;
+        }
+
+        .servicesHero h1 span {
+            color: var(--secondary);
+        }
+
+        .servicesHero p {
+            font-size: 1.08rem;
+            color: var(--muted);
+            max-width: 620px;
+            line-height: 1.75;
+            margin-bottom: 32px;
+            position: relative;
+            z-index: 1;
+        }
+
+        .heroActions {
+            display: flex;
+            gap: 16px;
+            flex-wrap: wrap;
+            justify-content: center;
+            position: relative;
+            z-index: 1;
+        }
+
+        .heroBtnPrimary {
+            padding: 13px 32px;
+            background: var(--secondary);
+            color: #fff;
+            border: none;
+            border-radius: 12px;
+            font-size: 1rem;
+            font-weight: 600;
+            cursor: pointer;
+            text-decoration: none;
+            transition: all 0.2s ease;
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+        }
+
+        .heroBtnPrimary:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 10px 24px rgba(230, 126, 34, 0.3);
+            background: #d35400;
+        }
+
+        .heroBtnSecondary {
+            padding: 13px 32px;
+            background: transparent;
+            color: var(--primary);
+            border: 2px solid var(--border);
+            border-radius: 12px;
+            font-size: 1rem;
+            font-weight: 600;
+            cursor: pointer;
+            text-decoration: none;
+            transition: all 0.2s ease;
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+        }
+
+        .heroBtnSecondary:hover {
+            border-color: var(--primary);
+            background: var(--surface);
+            transform: translateY(-3px);
+        }
+
+        /* Service Categories */
+        .serviceCategorySection {
+            width: 100%;
+            padding: 76px 20px;
+            background: var(--dark);
+            border-bottom: 1px solid var(--border);
+            display: flex;
+            justify-content: center;
+        }
+
+        .serviceCategorySection.altBg {
+            background: var(--surface);
+        }
+
+        .categoryInner {
+            width: 100%;
+            max-width: 1200px;
+            display: flex;
+            flex-direction: column;
+            gap: 32px;
+        }
+
+        .categoryHeader {
+            display: flex;
+            flex-direction: column;
+            gap: 12px;
+            max-width: 760px;
+        }
+
+        .categoryBadge {
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            width: fit-content;
+            padding: 5px 14px;
+            border-radius: 20px;
+            font-size: 0.8rem;
+            font-weight: 700;
+            letter-spacing: 1.5px;
+            text-transform: uppercase;
+            background: rgba(230, 126, 34, 0.12);
+            color: var(--secondary);
+            border: 1px solid rgba(230, 126, 34, 0.25);
+        }
+
+        .categoryHeader h2 {
+            font-size: clamp(1.7rem, 3.8vw, 2.5rem);
+            font-weight: 800;
+            color: var(--primary);
+            line-height: 1.2;
+        }
+
+        .categoryHeader p {
+            font-size: 1.03rem;
+            color: var(--muted);
+            line-height: 1.75;
+        }
+
+        .serviceCardsGrid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+            gap: 20px;
+            width: 100%;
+        }
+
+        .serviceItemCard {
+            background: var(--gray);
+            border: 1px solid var(--border);
+            border-left: 4px solid var(--secondary);
+            border-radius: 14px;
+            padding: 1.5rem;
+            box-shadow: 0 4px 16px var(--shadow);
+            display: flex;
+            align-items: flex-start;
+            gap: 14px;
+            transition: transform 0.22s ease, box-shadow 0.22s ease;
+        }
+
+        .serviceItemCard:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 12px 28px rgba(44, 62, 80, 0.12);
+        }
+
+        .serviceItemIcon {
+            width: 44px;
+            height: 44px;
+            border-radius: 11px;
+            background: rgba(230, 126, 34, 0.12);
+            color: var(--secondary);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 1.15rem;
+            flex-shrink: 0;
+        }
+
+        .serviceItemCard.navyAccent {
+            border-left-color: var(--primary);
+        }
+
+        .serviceItemCard.navyAccent .serviceItemIcon {
+            background: rgba(44, 62, 80, 0.1);
+            color: var(--primary);
+        }
+
+        .serviceItemText h3 {
+            font-size: 1.02rem;
+            font-weight: 700;
+            color: var(--optional);
+            line-height: 1.4;
+        }
+
+        .targetCustomersBox {
+            background: var(--gray);
+            border: 1px solid var(--border);
+            border-radius: 14px;
+            padding: 20px 24px;
+            display: flex;
+            flex-wrap: wrap;
+            align-items: center;
+            justify-content: space-between;
+            gap: 16px;
+            box-shadow: 0 2px 10px var(--shadow);
+        }
+
+        .targetLabel {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            font-weight: 700;
+            color: var(--primary);
+            font-size: 0.96rem;
+        }
+
+        .targetLabel i {
+            color: var(--secondary);
+            font-size: 1.1rem;
+        }
+
+        .targetDescription {
+            color: var(--muted);
+            font-size: 0.96rem;
+            line-height: 1.6;
+        }
+
+        .targetTags {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 8px;
+        }
+
+        .targetTag {
+            background: var(--surface);
+            color: var(--primary);
+            border: 1px solid var(--border);
+            padding: 5px 12px;
+            border-radius: 20px;
+            font-size: 0.84rem;
+            font-weight: 600;
+        }
+
+        /* Industry-Based Solutions */
+        .industrySection {
+            width: 100%;
+            padding: 80px 20px;
+            background: var(--surface);
+            border-bottom: 1px solid var(--border);
+            display: flex;
+            justify-content: center;
+        }
+
+        .industryHeader {
+            text-align: center;
+            align-items: center;
+            margin: 0 auto 8px;
+        }
+
+        .industryTableWrap {
+            width: 100%;
+            background: var(--gray);
+            border: 1px solid var(--border);
+            border-radius: 18px;
+            overflow: hidden;
+            box-shadow: 0 6px 24px var(--shadow);
+        }
+
+        .industryTable {
+            width: 100%;
+            border-collapse: collapse;
+            text-align: left;
+        }
+
+        .industryTable thead {
+            background: var(--optional);
+            color: #ffffff;
+        }
+
+        .industryTable th {
+            padding: 18px 26px;
+            font-size: 0.92rem;
+            font-weight: 700;
+            letter-spacing: 1px;
+            text-transform: uppercase;
+        }
+
+        .industryTable td {
+            padding: 20px 26px;
+            border-top: 1px solid var(--border);
+            vertical-align: middle;
+            font-size: 0.98rem;
+            color: var(--optional);
+        }
+
+        .industryTable tbody tr {
+            transition: background-color 0.2s ease;
+        }
+
+        .industryTable tbody tr:hover {
+            background-color: var(--surface);
+        }
+
+        .industryName {
+            display: inline-flex;
+            align-items: center;
+            gap: 12px;
+            font-weight: 700;
+            color: var(--primary);
+            white-space: nowrap;
+        }
+
+        .industryIcon {
+            width: 38px;
+            height: 38px;
+            border-radius: 10px;
+            background: rgba(230, 126, 34, 0.12);
+            color: var(--secondary);
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 1rem;
+            flex-shrink: 0;
+        }
+
+        .solutionsList {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 8px;
+        }
+
+        .solutionPill {
+            background: var(--surface);
+            border: 1px solid var(--border);
+            color: var(--optional);
+            padding: 6px 14px;
+            border-radius: 20px;
+            font-size: 0.88rem;
+            font-weight: 500;
+        }
+
+        /* CTA Strip */
+        .servicesCta {
+            width: 100%;
+            padding: 80px 20px;
+            background: var(--primary);
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            text-align: center;
+            gap: 16px;
+        }
+
+        .servicesCta h2 {
+            font-size: clamp(1.6rem, 4vw, 2.4rem);
+            color: #ffffff;
+            font-weight: 800;
+        }
+
+        .servicesCta p {
+            color: rgba(255, 255, 255, 0.72);
+            font-size: 1rem;
+            max-width: 520px;
+            line-height: 1.7;
+        }
+
+        .servicesCta a {
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            margin-top: 8px;
+            padding: 14px 36px;
+            background: var(--secondary);
+            color: #fff;
+            border-radius: 12px;
+            font-weight: 700;
+            font-size: 1rem;
+            text-decoration: none;
+            transition: all 0.2s ease;
+        }
+
+        .servicesCta a:hover {
+            background: #d35400;
+            transform: translateY(-3px);
+            box-shadow: 0 10px 24px rgba(230, 126, 34, 0.35);
+        }
+
+        /* Footer */
+        .servicesFooter {
+            background: #1e293b;
+            border-top: 3px solid var(--secondary);
+            color: #f8fafc;
+            padding: 28px 40px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 16px;
+        }
+
+        .servicesFooter p {
+            color: rgba(248, 250, 252, 0.5);
+            font-size: 0.88rem;
+        }
+
+        .servicesFooter a {
+            color: rgba(248, 250, 252, 0.6);
+            font-size: 1.2rem;
+            transition: color 0.2s ease;
+        }
+
+        .servicesFooter a:hover {
+            color: var(--secondary);
+        }
+
+        .footerSocialRow {
+            display: flex;
+            gap: 16px;
+        }
+
+        @media (max-width: 768px) {
+            .servicesHero {
+                padding: 110px 20px 50px;
+            }
+
+            .heroActions {
+                flex-direction: column;
+                align-items: center;
+                width: 100%;
+                max-width: 320px;
+            }
+
+            .heroBtnPrimary,
+            .heroBtnSecondary {
+                width: 100%;
+                justify-content: center;
+            }
+
+            .serviceCategorySection,
+            .industrySection {
+                padding: 56px 16px;
+            }
+
+            .industryTable thead {
+                display: none;
+            }
+
+            .industryTable,
+            .industryTable tbody,
+            .industryTable tr,
+            .industryTable td {
+                display: block;
+                width: 100%;
+            }
+
+            .industryTable tr {
+                border-top: 1px solid var(--border);
+                padding: 16px 18px;
+            }
+
+            .industryTable tr:first-child {
+                border-top: none;
+            }
+
+            .industryTable td {
+                border-top: none;
+                padding: 6px 0;
+            }
+
+            .servicesFooter {
+                flex-direction: column;
+                text-align: center;
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <!-- Loader -->
+    <div class="topLoders">
+        <div class="containerLoaders">
+            <div class="bar"></div>
+            <div class="bar"></div>
+            <div class="bar"></div>
+            <div class="bar"></div>
+        </div>
+    </div>
+
+    <!-- Page Container -->
+    <div class="servicesPage">
+
+        <!-- Navbar -->
+        <div class="navBar">
+            <nav>
+                <div class="logo">
+                    <img width="40px" height="45px" src="../assets/thumbnail.png" alt="Kafty Logo" />
+                </div>
+                <ul id="navLinks">
+                    <a href="../index.html">
+                        <li>Home</li>
+                    </a>
+                    <a href="../index.html#aboutUs">
+                        <li>About Us</li>
+                    </a>
+                    <a href="./services.html">
+                        <li>Services</li>
+                    </a>
+                    <a href="./products.html">
+                        <li>Our Products</li>
+                    </a>
+                    <a href="./internship.html">
+                        <li>Internship</li>
+                    </a>
+                    <a href="../index.html#contact">
+                        <li>Contact Us</li>
+                    </a>
+                </ul>
+                <div class="menu">
+                    <i class="fa-solid fa-bars"></i>
+                </div>
+            </nav>
+        </div>
+
+        <!-- Side Nav (mobile) -->
+        <div class="sideNav">
+            <div class="sideNavContent">
+                <div class="sideNavLogo">
+                    <img width="40px" height="40px" src="../assets/thumbnail.png" alt="" />
+                    <div class="sideNavClose">
+                        <i class="fa-solid fa-xmark"></i>
+                    </div>
+                </div>
+                <div id="sideNavLinks">
+                    <a class="closing" href="../index.html"> Home </a>
+                    <a class="closing" href="../index.html#aboutUs"> About Us </a>
+                    <a class="closing" href="./services.html"> Services </a>
+                    <a class="closing" href="./products.html"> Our Products </a>
+                    <a class="closing" href="./internship.html"> Internship </a>
+                    <a class="closing" href="../index.html#contact">Contact Us</a>
+                </div>
+                <div class="sideNavSocial">
+                    <a href="https://www.instagram.com/kaftytech" target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-instagram"></i></a>
+                    <a href=""><i class="fa-brands fa-facebook-f"></i></a>
+                    <a href="https://www.youtube.com/@KaftyTechnologies" target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-youtube"></i></a>
+                </div>
+            </div>
+        </div>
+
+        <!-- Hero -->
+        <div class="servicesHero">
+            <span class="heroTag">Kafty Technologies &mdash; Services Structure</span>
+            <h1>Digital Services Built for <span>Business Growth</span></h1>
+            <p>From responsive websites and mobile apps to custom web applications and industry-specific management systems, we craft reliable digital solutions tailored to your goals.</p>
+            <div class="heroActions">
+                <a class="heroBtnPrimary" href="../index.html#contact">
+                    Start a Project <i class="fa-solid fa-arrow-right"></i>
+                </a>
+                <a class="heroBtnSecondary" href="#industry-solutions">
+                    Industry Solutions <i class="fa-solid fa-layer-group"></i>
+                </a>
+            </div>
+        </div>
+
+        <!-- 1. Website Development -->
+        <section id="website-development" class="serviceCategorySection">
+            <div class="categoryInner">
+                <div class="categoryHeader">
+                    <span class="categoryBadge">01 &bull; Website Development</span>
+                    <h2>Website Development</h2>
+                    <p>Build a professional online presence for your business with modern, responsive and user-friendly websites.</p>
+                </div>
+
+                <div class="serviceCardsGrid">
+                    <div class="serviceItemCard fade-in">
+                        <div class="serviceItemIcon"><i class="fa-solid fa-briefcase"></i></div>
+                        <div class="serviceItemText">
+                            <h3>Business Website Development</h3>
+                        </div>
+                    </div>
+                    <div class="serviceItemCard fade-in">
+                        <div class="serviceItemIcon"><i class="fa-solid fa-building"></i></div>
+                        <div class="serviceItemText">
+                            <h3>Corporate Website Development</h3>
+                        </div>
+                    </div>
+                    <div class="serviceItemCard fade-in">
+                        <div class="serviceItemIcon"><i class="fa-solid fa-cart-shopping"></i></div>
+                        <div class="serviceItemText">
+                            <h3>E-commerce Website Development</h3>
+                        </div>
+                    </div>
+                    <div class="serviceItemCard fade-in">
+                        <div class="serviceItemIcon"><i class="fa-solid fa-id-card"></i></div>
+                        <div class="serviceItemText">
+                            <h3>Portfolio Website Development</h3>
+                        </div>
+                    </div>
+                    <div class="serviceItemCard fade-in">
+                        <div class="serviceItemIcon"><i class="fa-solid fa-rocket"></i></div>
+                        <div class="serviceItemText">
+                            <h3>Landing Page Development</h3>
+                        </div>
+                    </div>
+                    <div class="serviceItemCard fade-in">
+                        <div class="serviceItemIcon"><i class="fa-solid fa-wand-magic-sparkles"></i></div>
+                        <div class="serviceItemText">
+                            <h3>Website Redesign &amp; Modernization</h3>
+                        </div>
+                    </div>
+                    <div class="serviceItemCard fade-in">
+                        <div class="serviceItemIcon"><i class="fa-solid fa-magnifying-glass-chart"></i></div>
+                        <div class="serviceItemText">
+                            <h3>SEO-Friendly Website Development</h3>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="targetCustomersBox">
+                    <div>
+                        <div class="targetLabel">
+                            <i class="fa-solid fa-users"></i>
+                            <span>Target Customers</span>
+                        </div>
+                        <p class="targetDescription">Small businesses, startups, professionals, institutions and established companies.</p>
+                    </div>
+                    <div class="targetTags">
+                        <span class="targetTag">Small Businesses</span>
+                        <span class="targetTag">Startups</span>
+                        <span class="targetTag">Professionals</span>
+                        <span class="targetTag">Institutions</span>
+                        <span class="targetTag">Established Companies</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 2. Web Application Development -->
+        <section id="web-app-development" class="serviceCategorySection altBg">
+            <div class="categoryInner">
+                <div class="categoryHeader">
+                    <span class="categoryBadge">02 &bull; Web Application Development</span>
+                    <h2>Web Application Development</h2>
+                    <p>Transform your business operations with custom web applications designed to automate processes, manage operations and improve productivity.</p>
+                </div>
+
+                <div class="serviceCardsGrid">
+                    <div class="serviceItemCard navyAccent fade-in">
+                        <div class="serviceItemIcon"><i class="fa-solid fa-laptop-code"></i></div>
+                        <div class="serviceItemText">
+                            <h3>Custom Web Application Development</h3>
+                        </div>
+                    </div>
+                    <div class="serviceItemCard navyAccent fade-in">
+                        <div class="serviceItemIcon"><i class="fa-solid fa-handshake"></i></div>
+                        <div class="serviceItemText">
+                            <h3>CRM Development</h3>
+                        </div>
+                    </div>
+                    <div class="serviceItemCard navyAccent fade-in">
+                        <div class="serviceItemIcon"><i class="fa-solid fa-diagram-project"></i></div>
+                        <div class="serviceItemText">
+                            <h3>ERP Development</h3>
+                        </div>
+                    </div>
+                    <div class="serviceItemCard navyAccent fade-in">
+                        <div class="serviceItemIcon"><i class="fa-solid fa-sliders"></i></div>
+                        <div class="serviceItemText">
+                            <h3>Management System Development</h3>
+                        </div>
+                    </div>
+                    <div class="serviceItemCard navyAccent fade-in">
+                        <div class="serviceItemIcon"><i class="fa-solid fa-cloud"></i></div>
+                        <div class="serviceItemText">
+                            <h3>SaaS Application Development</h3>
+                        </div>
+                    </div>
+                    <div class="serviceItemCard navyAccent fade-in">
+                        <div class="serviceItemIcon"><i class="fa-solid fa-gears"></i></div>
+                        <div class="serviceItemText">
+                            <h3>Business Process Automation</h3>
+                        </div>
+                    </div>
+                    <div class="serviceItemCard navyAccent fade-in">
+                        <div class="serviceItemIcon"><i class="fa-solid fa-code-branch"></i></div>
+                        <div class="serviceItemText">
+                            <h3>API Development &amp; Integration</h3>
+                        </div>
+                    </div>
+                    <div class="serviceItemCard navyAccent fade-in">
+                        <div class="serviceItemIcon"><i class="fa-solid fa-plug"></i></div>
+                        <div class="serviceItemText">
+                            <h3>Third-Party System Integration</h3>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="targetCustomersBox">
+                    <div>
+                        <div class="targetLabel">
+                            <i class="fa-solid fa-users"></i>
+                            <span>Target Customers</span>
+                        </div>
+                        <p class="targetDescription">Startups, educational institutions, businesses and enterprises.</p>
+                    </div>
+                    <div class="targetTags">
+                        <span class="targetTag">Startups</span>
+                        <span class="targetTag">Educational Institutions</span>
+                        <span class="targetTag">Businesses</span>
+                        <span class="targetTag">Enterprises</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 3. Mobile App Development -->
+        <section id="mobile-app-development" class="serviceCategorySection">
+            <div class="categoryInner">
+                <div class="categoryHeader">
+                    <span class="categoryBadge">03 &bull; Mobile App Development</span>
+                    <h2>Mobile App Development</h2>
+                    <p>Build fast, intuitive, and scalable mobile applications that engage your customers and streamline business operations on the go.</p>
+                </div>
+
+                <div class="serviceCardsGrid">
+                    <div class="serviceItemCard fade-in">
+                        <div class="serviceItemIcon"><i class="fa-brands fa-android"></i></div>
+                        <div class="serviceItemText">
+                            <h3>Android App Development</h3>
+                        </div>
+                    </div>
+                    <div class="serviceItemCard fade-in">
+                        <div class="serviceItemIcon"><i class="fa-brands fa-apple"></i></div>
+                        <div class="serviceItemText">
+                            <h3>iOS App Development</h3>
+                        </div>
+                    </div>
+                    <div class="serviceItemCard fade-in">
+                        <div class="serviceItemIcon"><i class="fa-solid fa-mobile-screen-button"></i></div>
+                        <div class="serviceItemText">
+                            <h3>Cross-Platform App Development</h3>
+                        </div>
+                    </div>
+                    <div class="serviceItemCard fade-in">
+                        <div class="serviceItemIcon"><i class="fa-solid fa-building-user"></i></div>
+                        <div class="serviceItemText">
+                            <h3>Business &amp; Enterprise Mobile Apps</h3>
+                        </div>
+                    </div>
+                    <div class="serviceItemCard fade-in">
+                        <div class="serviceItemIcon"><i class="fa-solid fa-bag-shopping"></i></div>
+                        <div class="serviceItemText">
+                            <h3>E-commerce Mobile App Development</h3>
+                        </div>
+                    </div>
+                    <div class="serviceItemCard fade-in">
+                        <div class="serviceItemIcon"><i class="fa-solid fa-calendar-check"></i></div>
+                        <div class="serviceItemText">
+                            <h3>On-Demand &amp; Booking Apps</h3>
+                        </div>
+                    </div>
+                    <div class="serviceItemCard fade-in">
+                        <div class="serviceItemIcon"><i class="fa-solid fa-pen-ruler"></i></div>
+                        <div class="serviceItemText">
+                            <h3>Mobile App UI/UX Design</h3>
+                        </div>
+                    </div>
+                    <div class="serviceItemCard fade-in">
+                        <div class="serviceItemIcon"><i class="fa-solid fa-screwdriver-wrench"></i></div>
+                        <div class="serviceItemText">
+                            <h3>App Maintenance &amp; API Integration</h3>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="targetCustomersBox">
+                    <div>
+                        <div class="targetLabel">
+                            <i class="fa-solid fa-users"></i>
+                            <span>Target Customers</span>
+                        </div>
+                        <p class="targetDescription">Startups, growing businesses, service providers and enterprises.</p>
+                    </div>
+                    <div class="targetTags">
+                        <span class="targetTag">Startups</span>
+                        <span class="targetTag">Growing Businesses</span>
+                        <span class="targetTag">Service Providers</span>
+                        <span class="targetTag">Enterprises</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Industry-Based Solutions -->
+        <section id="industry-solutions" class="industrySection">
+            <div class="categoryInner">
+                <div class="categoryHeader industryHeader">
+                    <span class="categoryBadge">Tailored Domains</span>
+                    <h2>Industry-Based Solutions</h2>
+                    <p>Purpose-built software and management workflows crafted for the operational needs of each sector.</p>
+                </div>
+
+                <div class="industryTableWrap">
+                    <table class="industryTable">
+                        <thead>
+                            <tr>
+                                <th>Industry</th>
+                                <th>Solutions</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td>
+                                    <span class="industryName">
+                                        <span class="industryIcon"><i class="fa-solid fa-graduation-cap"></i></span>
+                                        Education
+                                    </span>
+                                </td>
+                                <td>
+                                    <div class="solutionsList">
+                                        <span class="solutionPill">Institute Management</span>
+                                        <span class="solutionPill">Student Management</span>
+                                        <span class="solutionPill">Attendance &amp; Fees Management</span>
+                                    </div>
+                                </td>
+                            </tr>
+                            <tr>
+                                <td>
+                                    <span class="industryName">
+                                        <span class="industryIcon"><i class="fa-solid fa-heart-pulse"></i></span>
+                                        Healthcare
+                                    </span>
+                                </td>
+                                <td>
+                                    <div class="solutionsList">
+                                        <span class="solutionPill">Clinic Management</span>
+                                        <span class="solutionPill">Appointment Booking</span>
+                                    </div>
+                                </td>
+                            </tr>
+                            <tr>
+                                <td>
+                                    <span class="industryName">
+                                        <span class="industryIcon"><i class="fa-solid fa-store"></i></span>
+                                        Retail &amp; Business
+                                    </span>
+                                </td>
+                                <td>
+                                    <div class="solutionsList">
+                                        <span class="solutionPill">Inventory Management</span>
+                                        <span class="solutionPill">Billing &amp; Order Management</span>
+                                    </div>
+                                </td>
+                            </tr>
+                            <tr>
+                                <td>
+                                    <span class="industryName">
+                                        <span class="industryIcon"><i class="fa-solid fa-hotel"></i></span>
+                                        Hospitality
+                                    </span>
+                                </td>
+                                <td>
+                                    <div class="solutionsList">
+                                        <span class="solutionPill">Hotel Management</span>
+                                        <span class="solutionPill">Room Booking</span>
+                                    </div>
+                                </td>
+                            </tr>
+                            <tr>
+                                <td>
+                                    <span class="industryName">
+                                        <span class="industryIcon"><i class="fa-solid fa-ticket"></i></span>
+                                        Events
+                                    </span>
+                                </td>
+                                <td>
+                                    <div class="solutionsList">
+                                        <span class="solutionPill">Event Management</span>
+                                        <span class="solutionPill">Registration &amp; Ticket Management</span>
+                                    </div>
+                                </td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+        </section>
+
+        <!-- CTA Strip -->
+        <div class="servicesCta">
+            <h2>Ready to Build Your Digital Solution?</h2>
+            <p>Let's discuss your requirements. Our team is ready to craft a website or custom web application tailored to your business.</p>
+            <a href="../index.html#contact">
+                Contact Us Today <i class="fa-solid fa-arrow-right"></i>
+            </a>
+        </div>
+
+        <!-- Footer -->
+        <div class="servicesFooter">
+            <div>
+                <p>&copy; <span id="cpYear"></span> Kafty Technologies &mdash; Tirunelveli</p>
+                <p style="margin-top:4px;">
+                    <a href="mailto:kaftytechnologies@gmail.com"
+                        style="color:rgba(248,250,252,0.6); font-size:0.88rem;">kaftytechnologies@gmail.com</a>
+                </p>
+            </div>
+            <div class="footerSocialRow">
+                <a href="https://www.instagram.com/kaftytech" target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-instagram"></i></a>
+                <a href=""><i class="fa-brands fa-facebook-f"></i></a>
+                <a href="https://www.youtube.com/@KaftyTechnologies" target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-youtube"></i></a>
+            </div>
+        </div>
+
+    </div><!-- end servicesPage -->
+
+    <div class="scrollAni"></div>
+
+    <script src="../src/script.js"></script>
+    <script>
+        window.addEventListener("load", () => {
+            document.getElementsByClassName("topLoders")[0].style.display = "none";
+            document.getElementsByClassName("servicesPage")[0].style.display = "block";
+        });
+    </script>
+</body>
+
+</html>

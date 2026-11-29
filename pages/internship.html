@@ -1,0 +1,840 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description"
+        content="Join Kafty Technologies' 14-day free online internship program exclusively for college students in UI/UX Website Design and Web Application Development." />
+    <meta name="keywords"
+        content="Kafty Technologies internship, free online internship, college student internship, UI/UX design internship, web development internship, Tirunelveli" />
+    <meta property="og:title" content="Internship Program | Kafty Technologies" />
+    <meta property="og:description"
+        content="14-day free online internship exclusively for currently enrolled college students. Learn UI/UX Website Design or Web Application Development." />
+    <meta property="og:url" content="https://kaftytechnologies.in/pages/internship.html" />
+    <meta property="og:type" content="website" />
+    <meta name="robots" content="index, follow" />
+    <link rel="stylesheet" href="../style.css" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"
+        integrity="sha512-Evv84Mr4kqVGRNSgIGL/F/aIDqQb7xQ2vcrdIwxfjThSH8CSR7PBEakCr51Ck+w+/U6swU2Im1vVX0SVk9ABhg=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link rel="shortcut icon" href="../assets/thumbnail.png" type="image/x-icon" />
+    <title>Internship | Kafty Technologies</title>
+    <style>
+        /* ── Internship page local styles ── */
+        .internshipPage {
+            display: none;
+        }
+
+        /* Hero */
+        .internshipHero {
+            width: 100%;
+            min-height: 68vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            padding: 130px 20px 64px;
+            background: linear-gradient(135deg, #f8fafc 0%, #e8f4fd 100%);
+            border-bottom: 1px solid var(--border);
+            position: relative;
+            overflow: hidden;
+        }
+
+        .internshipHero::before {
+            content: "";
+            position: absolute;
+            width: 600px;
+            height: 600px;
+            border-radius: 50%;
+            background: radial-gradient(circle, rgba(230, 126, 34, 0.08) 0%, transparent 70%);
+            top: -120px;
+            right: -100px;
+            pointer-events: none;
+        }
+
+        .internshipHero::after {
+            content: "";
+            position: absolute;
+            width: 420px;
+            height: 420px;
+            border-radius: 50%;
+            background: radial-gradient(circle, rgba(44, 62, 80, 0.06) 0%, transparent 70%);
+            bottom: -90px;
+            left: -80px;
+            pointer-events: none;
+        }
+
+        .heroTag {
+            display: inline-block;
+            background: rgba(230, 126, 34, 0.12);
+            color: var(--secondary);
+            font-weight: 600;
+            font-size: 0.82rem;
+            letter-spacing: 2px;
+            text-transform: uppercase;
+            padding: 6px 16px;
+            border-radius: 20px;
+            margin-bottom: 18px;
+            border: 1px solid rgba(230, 126, 34, 0.25);
+            position: relative;
+            z-index: 1;
+        }
+
+        .internshipHero h1 {
+            font-size: clamp(2.1rem, 5vw, 3.4rem);
+            font-weight: 800;
+            color: var(--primary);
+            margin-bottom: 16px;
+            line-height: 1.2;
+            position: relative;
+            z-index: 1;
+        }
+
+        .internshipHero h1 span {
+            color: var(--secondary);
+        }
+
+        .internshipHero p {
+            font-size: 1.06rem;
+            color: var(--muted);
+            max-width: 640px;
+            line-height: 1.75;
+            margin-bottom: 28px;
+            position: relative;
+            z-index: 1;
+        }
+
+        .heroActions {
+            display: flex;
+            gap: 16px;
+            flex-wrap: wrap;
+            justify-content: center;
+            position: relative;
+            z-index: 1;
+        }
+
+        .heroBtnPrimary {
+            padding: 13px 32px;
+            background: var(--secondary);
+            color: #fff;
+            border: none;
+            border-radius: 12px;
+            font-size: 1rem;
+            font-weight: 600;
+            cursor: pointer;
+            text-decoration: none;
+            transition: all 0.2s ease;
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+        }
+
+        .heroBtnPrimary:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 10px 24px rgba(230, 126, 34, 0.3);
+            background: #d35400;
+        }
+
+        .heroBtnSecondary {
+            padding: 13px 32px;
+            background: transparent;
+            color: var(--primary);
+            border: 2px solid var(--border);
+            border-radius: 12px;
+            font-size: 1rem;
+            font-weight: 600;
+            cursor: pointer;
+            text-decoration: none;
+            transition: all 0.2s ease;
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+        }
+
+        .heroBtnSecondary:hover {
+            border-color: var(--primary);
+            background: var(--surface);
+            transform: translateY(-3px);
+        }
+
+        .highlightsBar {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 12px;
+            margin-top: 34px;
+            max-width: 900px;
+            position: relative;
+            z-index: 1;
+        }
+
+        .highlightPill {
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            background: var(--gray);
+            border: 1px solid var(--border);
+            padding: 9px 16px;
+            border-radius: 999px;
+            font-size: 0.9rem;
+            font-weight: 600;
+            color: var(--primary);
+            box-shadow: 0 2px 10px var(--shadow);
+        }
+
+        .highlightPill i {
+            color: var(--secondary);
+            font-size: 0.95rem;
+        }
+
+        /* Sections */
+        .internSection {
+            width: 100%;
+            padding: 76px 20px;
+            background: var(--dark);
+            border-bottom: 1px solid var(--border);
+            display: flex;
+            justify-content: center;
+        }
+
+        .internSection.altBg {
+            background: var(--surface);
+        }
+
+        .internInner {
+            width: 100%;
+            max-width: 1160px;
+            display: flex;
+            flex-direction: column;
+            gap: 32px;
+        }
+
+        .sectionHead {
+            display: flex;
+            flex-direction: column;
+            gap: 10px;
+            max-width: 680px;
+        }
+
+        .sectionHead.centered {
+            text-align: center;
+            align-items: center;
+            margin: 0 auto;
+        }
+
+        .sectionBadge {
+            display: inline-flex;
+            align-items: center;
+            width: fit-content;
+            padding: 5px 14px;
+            border-radius: 20px;
+            font-size: 0.78rem;
+            font-weight: 700;
+            letter-spacing: 1.5px;
+            text-transform: uppercase;
+            background: rgba(230, 126, 34, 0.12);
+            color: var(--secondary);
+            border: 1px solid rgba(230, 126, 34, 0.25);
+        }
+
+        .sectionHead h2 {
+            font-size: clamp(1.65rem, 3.6vw, 2.35rem);
+            font-weight: 800;
+            color: var(--primary);
+            line-height: 1.25;
+        }
+
+        .sectionHead p {
+            color: var(--muted);
+            font-size: 1rem;
+            line-height: 1.7;
+        }
+
+        /* Overview + Quick Info Grid */
+        .overviewGrid {
+            display: grid;
+            grid-template-columns: 1.35fr 1fr;
+            gap: 28px;
+            align-items: stretch;
+        }
+
+        .infoCard {
+            background: var(--gray);
+            border: 1px solid var(--border);
+            border-radius: 16px;
+            padding: 2rem;
+            box-shadow: 0 4px 18px var(--shadow);
+            display: flex;
+            flex-direction: column;
+            gap: 16px;
+        }
+
+        .infoCard h3 {
+            font-size: 1.25rem;
+            font-weight: 700;
+            color: var(--primary);
+        }
+
+        .infoCard p {
+            color: var(--muted);
+            font-size: 0.96rem;
+            line-height: 1.75;
+        }
+
+        .programSummaryList {
+            display: flex;
+            flex-direction: column;
+            gap: 14px;
+            margin-top: 4px;
+        }
+
+        .summaryRow {
+            background: var(--surface);
+            border: 1px solid var(--border);
+            border-left: 4px solid var(--secondary);
+            border-radius: 10px;
+            padding: 12px 16px;
+            display: flex;
+            flex-direction: column;
+            gap: 4px;
+        }
+
+        .summaryLabel {
+            font-size: 0.76rem;
+            font-weight: 700;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            color: var(--secondary);
+        }
+
+        .summaryValue {
+            font-size: 0.96rem;
+            font-weight: 600;
+            color: var(--optional);
+        }
+
+        /* Eligibility */
+        .eligibilityGrid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 18px;
+        }
+
+        .eligibilityItem {
+            background: var(--gray);
+            border: 1px solid var(--border);
+            border-radius: 14px;
+            padding: 1.35rem 1.4rem;
+            box-shadow: 0 4px 14px var(--shadow);
+            display: flex;
+            align-items: flex-start;
+            gap: 12px;
+        }
+
+        .eligibilityItem i {
+            color: var(--secondary);
+            font-size: 1.15rem;
+            margin-top: 3px;
+            flex-shrink: 0;
+        }
+
+        .eligibilityItem span {
+            color: var(--optional);
+            font-size: 0.95rem;
+            font-weight: 500;
+            line-height: 1.55;
+        }
+
+        .eligibilityNote {
+            background: rgba(230, 126, 34, 0.08);
+            border: 1px solid rgba(230, 126, 34, 0.25);
+            border-left: 4px solid var(--secondary);
+            border-radius: 12px;
+            padding: 14px 18px;
+            color: var(--optional);
+            font-size: 0.94rem;
+            line-height: 1.6;
+        }
+
+        /* Process Steps */
+        .stepsGrid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 20px;
+        }
+
+        .stepCard {
+            background: var(--gray);
+            border: 1px solid var(--border);
+            border-radius: 16px;
+            padding: 1.6rem 1.4rem;
+            box-shadow: 0 4px 16px var(--shadow);
+            display: flex;
+            flex-direction: column;
+            gap: 10px;
+            transition: transform 0.2s ease, box-shadow 0.2s ease;
+        }
+
+        .stepCard:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 12px 26px rgba(44, 62, 80, 0.12);
+        }
+
+        .stepNum {
+            width: 38px;
+            height: 38px;
+            border-radius: 10px;
+            background: rgba(230, 126, 34, 0.12);
+            color: var(--secondary);
+            font-weight: 800;
+            font-size: 0.95rem;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .stepCard h3 {
+            font-size: 1.04rem;
+            font-weight: 700;
+            color: var(--primary);
+        }
+
+        .stepCard p {
+            color: var(--muted);
+            font-size: 0.9rem;
+            line-height: 1.6;
+        }
+
+        /* FAQ */
+        .faqList {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+            gap: 16px;
+        }
+
+        .faqItem {
+            background: var(--gray);
+            border: 1px solid var(--border);
+            border-radius: 14px;
+            padding: 1.35rem 1.5rem;
+            box-shadow: 0 3px 12px var(--shadow);
+            display: flex;
+            flex-direction: column;
+            gap: 8px;
+        }
+
+        .faqItem h3 {
+            font-size: 1rem;
+            font-weight: 700;
+            color: var(--primary);
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+
+        .faqItem h3 i {
+            color: var(--secondary);
+            font-size: 0.95rem;
+            flex-shrink: 0;
+        }
+
+        .faqItem p {
+            color: var(--muted);
+            font-size: 0.92rem;
+            line-height: 1.65;
+        }
+
+        /* CTA Strip */
+        .internshipCta {
+            width: 100%;
+            padding: 80px 20px;
+            background: var(--primary);
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            text-align: center;
+            gap: 16px;
+        }
+
+        .internshipCta h2 {
+            font-size: clamp(1.6rem, 4vw, 2.4rem);
+            color: #ffffff;
+            font-weight: 800;
+        }
+
+        .internshipCta p {
+            color: rgba(255, 255, 255, 0.75);
+            font-size: 1rem;
+            max-width: 560px;
+            line-height: 1.7;
+        }
+
+        .internshipCta a {
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            margin-top: 8px;
+            padding: 14px 36px;
+            background: var(--secondary);
+            color: #fff;
+            border-radius: 12px;
+            font-weight: 700;
+            font-size: 1rem;
+            text-decoration: none;
+            transition: all 0.2s ease;
+        }
+
+        .internshipCta a:hover {
+            background: #d35400;
+            transform: translateY(-3px);
+            box-shadow: 0 10px 24px rgba(230, 126, 34, 0.35);
+        }
+
+        /* Footer */
+        .internshipFooter {
+            background: #1e293b;
+            border-top: 3px solid var(--secondary);
+            color: #f8fafc;
+            padding: 28px 40px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 16px;
+        }
+
+        .internshipFooter p {
+            color: rgba(248, 250, 252, 0.5);
+            font-size: 0.88rem;
+        }
+
+        .internshipFooter a {
+            color: rgba(248, 250, 252, 0.6);
+            font-size: 1.2rem;
+            transition: color 0.2s ease;
+        }
+
+        .internshipFooter a:hover {
+            color: var(--secondary);
+        }
+
+        .footerSocialRow {
+            display: flex;
+            gap: 16px;
+        }
+
+        @media (max-width: 820px) {
+            .overviewGrid {
+                grid-template-columns: 1fr;
+            }
+        }
+
+        @media (max-width: 768px) {
+            .internshipHero {
+                padding: 110px 20px 50px;
+            }
+
+            .heroActions {
+                flex-direction: column;
+                align-items: center;
+                width: 100%;
+                max-width: 320px;
+            }
+
+            .heroBtnPrimary,
+            .heroBtnSecondary {
+                width: 100%;
+                justify-content: center;
+            }
+
+            .internSection {
+                padding: 56px 16px;
+            }
+
+            .faqList {
+                grid-template-columns: 1fr;
+            }
+
+            .internshipFooter {
+                flex-direction: column;
+                text-align: center;
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <!-- Loader -->
+    <div class="topLoders">
+        <div class="containerLoaders">
+            <div class="bar"></div>
+            <div class="bar"></div>
+            <div class="bar"></div>
+            <div class="bar"></div>
+        </div>
+    </div>
+
+    <!-- Page Container -->
+    <div class="internshipPage">
+
+        <!-- Navbar -->
+        <div class="navBar">
+            <nav>
+                <div class="logo">
+                    <img width="40px" height="45px" src="../assets/thumbnail.png" alt="Kafty Logo" />
+                </div>
+                <ul id="navLinks">
+                    <a href="../index.html">
+                        <li>Home</li>
+                    </a>
+                    <a href="../index.html#aboutUs">
+                        <li>About Us</li>
+                    </a>
+                    <a href="./services.html">
+                        <li>Services</li>
+                    </a>
+                    <a href="./products.html">
+                        <li>Our Products</li>
+                    </a>
+                    <a href="./internship.html">
+                        <li>Internship</li>
+                    </a>
+                    <a href="../index.html#contact">
+                        <li>Contact Us</li>
+                    </a>
+                </ul>
+                <div class="menu">
+                    <i class="fa-solid fa-bars"></i>
+                </div>
+            </nav>
+        </div>
+
+        <!-- Side Nav (mobile) -->
+        <div class="sideNav">
+            <div class="sideNavContent">
+                <div class="sideNavLogo">
+                    <img width="40px" height="40px" src="../assets/thumbnail.png" alt="" />
+                    <div class="sideNavClose">
+                        <i class="fa-solid fa-xmark"></i>
+                    </div>
+                </div>
+                <div id="sideNavLinks">
+                    <a class="closing" href="../index.html"> Home </a>
+                    <a class="closing" href="../index.html#aboutUs"> About Us </a>
+                    <a class="closing" href="./services.html"> Services </a>
+                    <a class="closing" href="./products.html"> Our Products </a>
+                    <a class="closing" href="./internship.html"> Internship </a>
+                    <a class="closing" href="../index.html#contact">Contact Us</a>
+                </div>
+                <div class="sideNavSocial">
+                    <a href="https://www.instagram.com/kaftytech" target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-instagram"></i></a>
+                    <a href=""><i class="fa-brands fa-facebook-f"></i></a>
+                    <a href="https://www.youtube.com/@KaftyTechnologies" target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-youtube"></i></a>
+                </div>
+            </div>
+        </div>
+
+        <!-- Hero Section -->
+        <div class="internshipHero">
+            <span class="heroTag">Kafty Technologies &bull; Online Internship</span>
+            <h1>Learn. Build. <span>Experience.</span></h1>
+            <p>Start your professional journey with our 14-day free online internship program exclusively for college students. Explore industry technologies, practice real-world project concepts, and build confidence for the IT industry.</p>
+            <div class="heroActions">
+                <a class="heroBtnPrimary" href="https://forms.gle/U2s4HAXZqbjJdyAb6" target="_blank" rel="noopener noreferrer">
+                    Apply for Internship <i class="fa-solid fa-arrow-right"></i>
+                </a>
+                <a class="heroBtnSecondary" href="#how-to-join">
+                    How to Join <i class="fa-solid fa-list-check"></i>
+                </a>
+            </div>
+            <div class="highlightsBar">
+                <span class="highlightPill"><i class="fa-regular fa-clock"></i> 14 Days Duration</span>
+                <span class="highlightPill"><i class="fa-solid fa-laptop"></i> 100% Online Internship</span>
+                <span class="highlightPill"><i class="fa-solid fa-gift"></i> Free Internship</span>
+                <span class="highlightPill"><i class="fa-solid fa-ban"></i> No Registration Fee</span>
+                <span class="highlightPill"><i class="fa-solid fa-user-graduate"></i> College Students Only</span>
+            </div>
+        </div>
+
+        <!-- About & Quick Overview -->
+        <section class="internSection">
+            <div class="internInner">
+                <div class="overviewGrid">
+                    <div class="infoCard">
+                        <span class="sectionBadge">About Our Internship</span>
+                        <h3>Learn Beyond the Classroom</h3>
+                        <p>At Kafty Technologies, we believe practical experience is key to every student's career. Our 14-day program helps college students connect classroom knowledge with real-world workflows.</p>
+                        <p>Whether you choose <strong>UI/UX Website Design</strong> or <strong>Web Application Development</strong>, you will explore industry-relevant tools and build practical skills step by step.</p>
+                    </div>
+                    <div class="infoCard">
+                        <span class="sectionBadge">Program Snapshot</span>
+                        <div class="programSummaryList">
+                            <div class="summaryRow">
+                                <span class="summaryLabel">Eligibility</span>
+                                <span class="summaryValue">Currently Enrolled College Students</span>
+                            </div>
+                            <div class="summaryRow">
+                                <span class="summaryLabel">Programs</span>
+                                <span class="summaryValue">UI/UX Website Design &amp; Web Application Development</span>
+                            </div>
+                            <div class="summaryRow">
+                                <span class="summaryLabel">Certificate</span>
+                                <span class="summaryValue">Upon Successful Completion</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Who Can Apply -->
+        <section class="internSection altBg">
+            <div class="internInner">
+                <div class="sectionHead">
+                    <span class="sectionBadge">Eligibility</span>
+                    <h2>Who Can Apply for This Internship?</h2>
+                    <p>Designed exclusively for college students eager to build practical technical skills.</p>
+                </div>
+                <div class="eligibilityGrid">
+                    <div class="eligibilityItem">
+                        <i class="fa-solid fa-circle-check"></i>
+                        <span>Currently studying in a college or university.</span>
+                    </div>
+                    <div class="eligibilityItem">
+                        <i class="fa-solid fa-circle-check"></i>
+                        <span>Students from any degree or department can apply.</span>
+                    </div>
+                    <div class="eligibilityItem">
+                        <i class="fa-solid fa-circle-check"></i>
+                        <span>Basic computer knowledge is preferred.</span>
+                    </div>
+                    <div class="eligibilityItem">
+                        <i class="fa-solid fa-circle-check"></i>
+                        <span>Interest in learning website design or web development.</span>
+                    </div>
+                    <div class="eligibilityItem">
+                        <i class="fa-solid fa-circle-check"></i>
+                        <span>Willingness to participate in the 14-day online program.</span>
+                    </div>
+                </div>
+                <div class="eligibilityNote">
+                    <strong>Note:</strong> This internship is exclusively for currently enrolled college students. Graduated candidates are not eligible.
+                </div>
+            </div>
+        </section>
+
+        <!-- Application Process -->
+        <section id="how-to-join" class="internSection">
+            <div class="internInner">
+                <div class="sectionHead centered">
+                    <span class="sectionBadge">Application Process</span>
+                    <h2>How to Join Kafty Technologies?</h2>
+                    <p>Five simple steps to start your 14-day online internship.</p>
+                </div>
+                <div class="stepsGrid">
+                    <div class="stepCard">
+                        <span class="stepNum">01</span>
+                        <h3>Choose Your Track</h3>
+                        <p>Select UI/UX Website Design or Web Application Development.</p>
+                    </div>
+                    <div class="stepCard">
+                        <span class="stepNum">02</span>
+                        <h3>Submit Application</h3>
+                        <p>Complete and submit our online Google Form.</p>
+                    </div>
+                    <div class="stepCard">
+                        <span class="stepNum">03</span>
+                        <h3>Application Review</h3>
+                        <p>Our team reviews your submitted application.</p>
+                    </div>
+                    <div class="stepCard">
+                        <span class="stepNum">04</span>
+                        <h3>Confirmation</h3>
+                        <p>Shortlisted students receive an internship confirmation.</p>
+                    </div>
+                    <div class="stepCard">
+                        <span class="stepNum">05</span>
+                        <h3>Start Learning</h3>
+                        <p>Begin your 14-day online internship journey.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- FAQ Section -->
+        <section class="internSection altBg">
+            <div class="internInner">
+                <div class="sectionHead centered">
+                    <span class="sectionBadge">FAQ</span>
+                    <h2>Frequently Asked Questions</h2>
+                </div>
+                <div class="faqList">
+                    <div class="faqItem">
+                        <h3><i class="fa-solid fa-circle-question"></i> Is this internship free?</h3>
+                        <p>Yes. It is completely free with no registration or internship fee.</p>
+                    </div>
+                    <div class="faqItem">
+                        <h3><i class="fa-solid fa-circle-question"></i> Is this an online internship?</h3>
+                        <p>Yes. The entire internship is conducted remotely, so you can join from anywhere.</p>
+                    </div>
+                    <div class="faqItem">
+                        <h3><i class="fa-solid fa-circle-question"></i> Who can apply?</h3>
+                        <p>Only currently enrolled college students can apply.</p>
+                    </div>
+                    <div class="faqItem">
+                        <h3><i class="fa-solid fa-circle-question"></i> What is the internship duration?</h3>
+                        <p>The internship duration is 14 days.</p>
+                    </div>
+                    <div class="faqItem">
+                        <h3><i class="fa-solid fa-circle-question"></i> Is this a paid internship?</h3>
+                        <p>No. This is an unpaid learning internship program.</p>
+                    </div>
+                    <div class="faqItem">
+                        <h3><i class="fa-solid fa-circle-question"></i> Will I receive an internship certificate?</h3>
+                        <p>Yes. Students who successfully complete the requirements receive a completion certificate.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Final CTA Section -->
+        <div class="internshipCta">
+            <h2>Your Learning Journey Starts Here!</h2>
+            <p>Don't limit your learning to classrooms. Join our 14-day free online internship program for college students and start your journey with Kafty Technologies.</p>
+            <a href="https://forms.gle/U2s4HAXZqbjJdyAb6" target="_blank" rel="noopener noreferrer">
+                Apply for Internship <i class="fa-solid fa-arrow-right"></i>
+            </a>
+        </div>
+
+        <!-- Footer -->
+        <div class="internshipFooter">
+            <div>
+                <p>&copy; <span id="cpYear"></span> Kafty Technologies &mdash; Tirunelveli</p>
+                <p style="margin-top:4px;">
+                    <a href="mailto:kaftytechnologies@gmail.com"
+                        style="color:rgba(248,250,252,0.6); font-size:0.88rem;">kaftytechnologies@gmail.com</a>
+                </p>
+            </div>
+            <div class="footerSocialRow">
+                <a href="https://www.instagram.com/kaftytech" target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-instagram"></i></a>
+                <a href=""><i class="fa-brands fa-facebook-f"></i></a>
+                <a href="https://www.youtube.com/@KaftyTechnologies" target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-youtube"></i></a>
+            </div>
+        </div>
+
+    </div><!-- end internshipPage -->
+
+    <div class="scrollAni"></div>
+
+    <script src="../src/script.js"></script>
+    <script>
+        window.addEventListener("load", () => {
+            document.getElementsByClassName("topLoders")[0].style.display = "none";
+            document.getElementsByClassName("internshipPage")[0].style.display = "block";
+        });
+    </script>
+</body>
+
+</html>

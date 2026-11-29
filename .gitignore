@@ -1,1 +1,3 @@
 .prettierrc
+vendor/
+api/config.php
